@@ -6,6 +6,8 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 
 在 App 里「我的 → 插件管理 → 添加订阅地址」粘贴上面地址即可。
 
+**插件清单（哪个好哪个坏，逐个标注）**：[PLUGINS.md](PLUGINS.md)
+
 ## 合并说明（2026-12-23）
 
 - 上游源 1：`https://my-name-is-alan.github.io/idj-plugins/subscription.json`（74 个）
