@@ -2004,7 +2004,7 @@
   {
    "id": "com.idj.ext.huangsecangku",
    "name": "黄色仓库",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "type": "video",
    "adult": true,
    "description": "黄色仓库（hsck01.net，MacCMS）。5 个分类，列表直链播放页，播放走 player.centercdn.top 嵌的真 m3u8。搜索未在线验通，待手机终验。",
