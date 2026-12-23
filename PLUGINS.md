@@ -1,10 +1,10 @@
 # 插件清单（2026-12-23 合并版）
 
-总数 **352**：✅ 可用（结构完整）**297** ｜ ❌ 坏的（裸清单无脚本）**55** ｜ 🔧 其中本地修复版 **24**（已含在可用数内）
+总数 **352**：✅ 可用（结构完整）**303** ｜ ❌ 坏的（裸清单无脚本）**49** ｜ 🔧 其中本地修复版 **24**（已含在可用数内）
 
-判定标准：包文件为完整 JSON 且含 `files` 入口脚本 = 可用；包文件只有 manifest、没有脚本文件 = 坏的（上游从未发布脚本，装进 App 会报语法错）。
+判定标准：包文件为完整 JSON 且含 `files` 入口脚本 = 可用；包文件只有 manifest、没有脚本文件 = 坏的（装进 App 会报语法错）。逐包校验表在本机 `~/workspace/idj-merged/final-report.tsv`（含每包大小与 sha256）。
 
-**坏的 55 个全部属于同一种情况：本身就没有插件本体**——下载到的包文件打开就是一份 manifest（里面写着入口脚本名），但 `files` 字段根本不存在，一行脚本都没有，不是「本体坏了」，是本体从未发布。逐个复核过，55 个无一例外。逐包校验表在本机 `~/workspace/idj-merged/final-report.tsv`（含每包大小与 sha256）。
+坏的 49 个全部是「本身就没有插件本体」：包文件就是一份 manifest、一行脚本都没有，逐个复核无一例外。另外曾有 6 个同类包（com.eric.*）的本体以散装形式（manifest.json + main.js 分开）挂在原作者站上，已找回重打包、归入可用，名单见仓库 README。
 
 ## 🔧 本地修复版（24 个，替换上游原版，全链复测可用）
 
@@ -35,12 +35,18 @@
 | SWAG 短视频 | `com.iduanju.hp.swag-shortvideo` | 1.0.1 | shortdrama |
 | XloveCam | `com.iduanju.hp.xlovecam` | 1.0.1 | video |
 
-## ✅ 可用（297 个，含上面 24 个修复版）
+## ✅ 可用（303 个，含上面 24 个修复版）
 
 | 名称 | id | 版本 | 来源 | 类型 | 成人 |
 |---|---|---|---|---|---|
 | 4KVM | `com.eric.idj.4kvm` | 1.0.20 | 本地修复 | video |  |
+| 足球直播 | `com.eric.idj.footballlive` | 0.9.18 | 源2 Zaka | live |  |
+| 黄瓜AI短剧 | `com.eric.idj.hgaihub` | 1.3.21 | 源2 Zaka | shortdrama | 是 |
 | 黄瓜短剧 | `com.eric.idj.huanggua` | 1.4.14 | 本地修复 | shortdrama | 是 |
+| 黄果短剧 | `com.eric.idj.huangguo` | 1.1.11 | 源2 Zaka | shortdrama | 是 |
+| StripChat | `com.eric.idj.stripchat` | 1.0.0 | 源2 Zaka | video | 是 |
+| 糖心Vlog | `com.eric.idj.tangxin` | 1.0.0 | 源2 Zaka | video | 是 |
+| XVideos | `com.eric.idj.xvideos` | 1.0.13 | 源2 Zaka | video | 是 |
 | 野果短剧 | `com.eric.idj.yeguodj` | 0.4.15 | 本地修复 | shortdrama | 是 |
 | 911爆料 | `com.idj.911bl` | 1.0.12 | 源1 Alan | video | 是 |
 | 2048 AI短剧 | `com.idj.ai2048` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -337,16 +343,10 @@
 | you爱爱小说 | `com.uaa3.novel` | 1.0.0 | 源2 Zaka | novel | 是 |
 | MangaDex | `local.iduanju.mangadex` | 1.0.0 | 源2 Zaka | comic |  |
 
-## ❌ 坏的 · 裸清单坏包（55 个，只有清单没有脚本）
+## ❌ 坏的 · 裸清单坏包（49 个，只有清单没有脚本）
 
 | 名称 | id | 版本 | 来源 | 类型 |
 |---|---|---|---|---|
-| 足球直播 | `com.eric.idj.footballlive` | 0.9.18 | 源2 Zaka | live |
-| 黄瓜AI短剧 | `com.eric.idj.hgaihub` | 1.3.21 | 源2 Zaka | shortdrama |
-| 黄果短剧 | `com.eric.idj.huangguo` | 1.1.11 | 源2 Zaka | shortdrama |
-| StripChat | `com.eric.idj.stripchat` | 1.0.0 | 源2 Zaka | video |
-| 糖心Vlog | `com.eric.idj.tangxin` | 1.0.0 | 源2 Zaka | video |
-| XVideos | `com.eric.idj.xvideos` | 1.0.13 | 源2 Zaka | video |
 | A123 | `com.idj.a123` | 1.0.0 | 源2 Zaka | video |
 | AVDB | `com.idj.bundled.avdb` | 1.0.16 | 源2 Zaka | video |
 | 爱薇社区 | `com.idj.bundled.avjb` | 1.0.13 | 源2 Zaka | video |
