@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "id": "com.eric.idj.footballlive",
+  "name": "足球直播",
+  "version": "0.9.18",
+  "author": {
+    "name": "Eric",
+    "contact": "https://github.com/ericto888/iduanju-sources"
+  },
+  "description": "足球直播插件：修复 JRS 解密后 123kq.live HLS CDN 拦截；保留原公共 CDN 白名单与球队中文匹配。",
+  "type": "live",
+  "adult": false,
+  "minAppVersion": "1.6",
+  "entry": "main.js",
+  "permissions": {
+    "http": [
+      "v0-sc.miguvideo.com",
+      "vms-sc.miguvideo.com",
+      "play.miguvideo.com",
+      "88kanqiu.cx",
+      "www.88kanqiu.cx",
+      "play.sportsteam356.com",
+      "play.sportsteam368.com",
+      "m.sportsteam53.com",
+      "m.jw1104.com",
+      "play.jgdhds.com",
+      "im-imgs-bucket.oss-accelerate.aliyuncs.com",
+      "worldcup26.ir"
+    ],
+    "media": [
+      "*.miguvideo.com",
+      "*.ooo0ooo.top",
+      "rtmpcdn.com",
+      "www.rtmpcdn.com",
+      "spl.tiyucdn.com",
+      "hls.szsummer.cn",
+      "hlsz.yjjcfw.com",
+      "play.aarray.cn",
+      "pul-tenm.gkykp.com",
+      "*.71edge.com",
+      "*.njscwh.com",
+      "*.hztx2020.com",
+      "*.hunbiad.cn",
+      "*.gkykp.com",
+      "*.yjjcfw.com",
+      "*.123kq.live"
+    ],
+    "storage": false,
+    "login": false
+  },
+  "capabilities": [
+    "localizeTeams",
+    "getMatches",
+    "matchEvent",
+    "getChannels",
+    "resolve",
+    "getStatus",
+    "getLeagueCatalog"
+  ],
+  "settings": [
+    {
+      "key": "jrsEnabled",
+      "name": "JRS 线路",
+      "type": "select",
+      "default": "跟随旧设置",
+      "options": [
+        "跟随旧设置",
+        "开启",
+        "关闭"
+      ]
+    },
+    {
+      "key": "source88Enabled",
+      "name": "88 线路",
+      "type": "select",
+      "default": "跟随旧设置",
+      "options": [
+        "跟随旧设置",
+        "开启",
+        "关闭"
+      ]
+    },
+    {
+      "key": "miguEnabled",
+      "name": "咪咕线路（匿名 720P）",
+      "type": "select",
+      "default": "开启",
+      "options": [
+        "开启",
+        "关闭"
+      ]
+    }
+  ],
+  "update": {
+    "url": "https://idjsrc.web.zaka.live/packages/com.eric.idj.footballlive/manifest.json",
+    "channel": "stable"
+  }
+}
