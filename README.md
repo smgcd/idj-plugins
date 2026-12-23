@@ -13,7 +13,7 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 - 上游源 1：`https://my-name-is-alan.github.io/idj-plugins/subscription.json`（74 个）
 - 上游源 2：`https://idjsrc.web.zaka.live/subscription.json`（348 个）
 - 按插件 id 去重：重合 70 个，同 id 取高版本（红果短剧取源 1 的 2.0.24，其余重合多取源 2 的较新版本）
-- 合并后共 **352** 个插件：结构完整可运行 **297** 个、裸清单坏包 **55** 个（见下）
+- 合并后共 **352** 个插件：结构完整可运行 **303** 个、裸清单坏包 **49** 个（见下）
 - 逐包校验：包内 manifest 的 id / 版本与本订阅条目全部一致，无错位
 
 ## 本地修复版（24 个，替换上游原版）
@@ -45,16 +45,21 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 - `com.iduanju.hp.swag-shortvideo` 1.0.1
 - `com.iduanju.hp.xlovecam` 1.0.1
 
+## 散装本体找回重打包（6 个）
+
+以下 6 个在订阅包里只有 manifest，但原作者在 Zaka 站上以散装形式（manifest.json + main.js 分开）发布了本体，已找回并按标准包格式重打包（作者原版脚本，未改代码，语法校验通过）：
+
+- `com.eric.idj.tangxin` 糖心Vlog 1.0.0
+- `com.eric.idj.footballlive` 足球直播 0.9.18
+- `com.eric.idj.hgaihub` 黄瓜AI短剧 1.3.21
+- `com.eric.idj.huangguo` 黄果短剧 1.1.11
+- `com.eric.idj.stripchat` StripChat 1.0.0
+- `com.eric.idj.xvideos` XVideos 1.0.13
+
 ## 裸清单坏包（只有清单、没有脚本，装上也用不了）
 
 以下包在上游就只有 manifest、没有入口脚本（从未发布），按「全收」原则原样保留，仅在此点名：
 
-- `com.eric.idj.footballlive` 0.9.18
-- `com.eric.idj.hgaihub` 1.3.21
-- `com.eric.idj.huangguo` 1.1.11
-- `com.eric.idj.stripchat` 1.0.0
-- `com.eric.idj.tangxin` 1.0.0
-- `com.eric.idj.xvideos` 1.0.13
 - `com.idj.a123` 1.0.0
 - `com.idj.bundled.avdb` 1.0.16
 - `com.idj.bundled.avjb` 1.0.13
