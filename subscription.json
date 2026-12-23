@@ -182,12 +182,15 @@
       "manifest": "packages/com.idj.bundled.avjb.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.13",
+      "version": "1.0.14",
       "description": "爱薇社区（avjb.com）：国产/日本/动漫 AV，KVS 站；播放调详情页 CSRF + /player/spped.php 拿三条签名线路（480p/1080p HLS）；只列免费片（最新走站方免费筛选，分类/搜索过滤门控卡），有免费片的分类在前、没免费片的 9 个分类放最后。",
       "integrity": {
         "files": {
           "avjb.js": "sha256-ETtR8ljpt41padbjd6tRARRJeXhPIkeTAga8kv7zKZ8="
         }
+      },
+      "author": {
+        "name": "小多"
       }
     },
     {
@@ -196,8 +199,11 @@
       "manifest": "packages/com.idj.bundled.avjoy.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.12",
-      "description": "AVJOY：日系 AV（中文字幕）；详情 /video/{数字id}/，播放页内嵌 <source> 的 mp4 直链（随机 vc* CDN 后缀，带 Referer 门禁、约 2 小时到期）。"
+      "version": "1.0.13",
+      "description": "AVJOY：日系 AV（中文字幕）；详情 /video/{数字id}/，播放页内嵌 <source> 的 mp4 直链（随机 vc* CDN 后缀，带 Referer 门禁、约 2 小时到期）。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.bulun",
@@ -205,8 +211,11 @@
       "manifest": "packages/com.idj.bundled.bulun.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.17",
-      "description": "海角乱伦：MacCMS 成人影片库；首页 /vod/ 60 条（分页重叠，home 只取第 1 页）；分类 /vodtype/{id}/ 20 条/页；详情 /voddetail/{id}/ 单集；播放页 var player_data 的 m3u8，play() 直接返回 CF 清单代理地址（Worker 在服务端取 master→变体→绝对化，手机不再做慢请求，流 host 轮换也不怕）。搜索 /vodsearch/-------------.html?wd=。"
+      "version": "1.0.18",
+      "description": "海角乱伦：MacCMS 成人影片库；首页 /vod/ 60 条（分页重叠，home 只取第 1 页）；分类 /vodtype/{id}/ 20 条/页；详情 /voddetail/{id}/ 单集；播放页 var player_data 的 m3u8，play() 直接返回 CF 清单代理地址（Worker 在服务端取 master→变体→绝对化，手机不再做慢请求，流 host 轮换也不怕）。搜索 /vodsearch/-------------.html?wd=。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.caoliu",
@@ -223,8 +232,11 @@
       "manifest": "packages/com.idj.bundled.douyinship.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.11",
-      "description": "抖阴视频：MacCMS 成人影片库；8 分类 /index.php/vod/type/id/{1-8}.html，每页 24 条，分页 /page/{p}.html；详情 /index.php/vod/detail/id/{n}.html 单集；播放页 player_aaaa JSON 的 kjbwhcnao.com m3u8（无加密、不带 Referer 也 200）。站内搜索坏了（任何词都 500），不提供搜索。"
+      "version": "1.0.12",
+      "description": "抖阴视频：MacCMS 成人影片库；8 分类 /index.php/vod/type/id/{1-8}.html，每页 24 条，分页 /page/{p}.html；详情 /index.php/vod/detail/id/{n}.html 单集；播放页 player_aaaa JSON 的 kjbwhcnao.com m3u8（无加密、不带 Referer 也 200）。站内搜索坏了（任何词都 500），不提供搜索。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.duanju84",
@@ -232,8 +244,11 @@
       "manifest": "packages/com.idj.bundled.duanju84.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.11",
-      "description": "短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）。"
+      "version": "1.0.12",
+      "description": "短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.duodu",
@@ -259,8 +274,11 @@
       "manifest": "packages/com.idj.bundled.fenghuang.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.11",
-      "description": "凤凰免费AI（fenghuangdjpop.buzz）：AI成人短剧、AI剧集、AI成人漫剧，另有麻豆与番号内容，MacCMS 站，全站免费，无登录。\n\n播放：详情页按集列出，点哪集播哪集；播放页 player_aaaa 明文 m3u8，原画 HLS。流 host 按片轮换（aim3u8.vip、98jpm3u8.vip 已实测出真流）。封面 98jpg1.vip 真 JPEG。\n\nv1.0.0：首版。首页 /lucky7/、分类 AI成人短剧 / AI成人漫剧 / AI剧集（可翻页）、中文搜索（可翻页）。"
+      "version": "1.0.12",
+      "description": "凤凰免费AI（fenghuangdjpop.buzz）：AI成人短剧、AI剧集、AI成人漫剧，另有麻豆与番号内容，MacCMS 站，全站免费，无登录。\n\n播放：详情页按集列出，点哪集播哪集；播放页 player_aaaa 明文 m3u8，原画 HLS。流 host 按片轮换（aim3u8.vip、98jpm3u8.vip 已实测出真流）。封面 98jpg1.vip 真 JPEG。\n\nv1.0.0：首版。首页 /lucky7/、分类 AI成人短剧 / AI成人漫剧 / AI剧集（可翻页）、中文搜索（可翻页）。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.footballlive",
@@ -322,8 +340,11 @@
       "manifest": "packages/com.idj.bundled.hohoj.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.14",
-      "description": "HoHo：免費日本 AV， 無碼 / 有碼 / 中文字幕 / 歐美 4 個分類，關鍵詞搜索與翻頁；詳情頁解析播放器地址（HLS）。"
+      "version": "1.0.15",
+      "description": "HoHo：免費日本 AV， 無碼 / 有碼 / 中文字幕 / 歐美 4 個分類，關鍵詞搜索與翻頁；詳情頁解析播放器地址（HLS）。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.hongguo",
@@ -358,8 +379,11 @@
       "manifest": "packages/com.idj.bundled.huanghuo.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.13",
-      "description": "黄火短剧：AI 成人短剧/漫剧/成人视频，列表/分类/搜索/选集，播放走站内 HLS 直链。"
+      "version": "1.0.14",
+      "description": "黄火短剧：AI 成人短剧/漫剧/成人视频，列表/分类/搜索/选集，播放走站内 HLS 直链。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.huangtao",
@@ -367,12 +391,15 @@
       "manifest": "packages/com.idj.bundled.huangtao.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.10",
+      "version": "1.0.11",
       "description": "黄桃短剧（huangtaodj.com）：成人向竖屏短剧，真人/AI短剧/AI漫剧/魔改；列表 /browse/（18 条/页，内容线/题材筛选），详情分集标免费/金币，播放 /play/<id>/<集>.m3u8 直链 HLS；金币集站方回 402，插件明说需金币解锁。",
       "integrity": {
         "files": {
           "huangtao.js": "sha256-/ptJ086KVmOS4wtTYaugz79Hf3nTc8rsXxHQKgvhhz8="
         }
+      },
+      "author": {
+        "name": "小多"
       }
     },
     {
@@ -381,8 +408,11 @@
       "manifest": "packages/com.idj.bundled.hudie.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.11",
-      "description": "南瓜影视（nangua1.tv）：电影/电视剧/综艺/动漫/短剧/纪录片/体育/华人/音乐/游戏"
+      "version": "1.0.12",
+      "description": "南瓜影视（nangua1.tv）：电影/电视剧/综艺/动漫/短剧/纪录片/体育/华人/音乐/游戏",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.jable",
@@ -444,8 +474,11 @@
       "manifest": "packages/com.idj.bundled.lizhi.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.11",
-      "description": "荔枝短剧（liz01.com）：全站 858 部 AI短剧，都市 / 现言 / 古装 / 玄幻 / 商战 / 古言 / 仙侠 / 战神 / 甜宠 / 奇幻 / 逆袭 / 青春 / 权谋 / 科幻 / 动作 / 家庭 / 穿越 / 男同 共 18 个分类，外加全部短剧、热门、热播周榜三个聚合入口和热门标签入口；全部支持翻页、关键词搜索。\n\n封面：站点封面是 AES-256 加密的图，App 直接拿是乱码，本插件全部预先解密、缩图后托管，列表和详情都能正常出图。\n\n取流：走站点带签名的 HLS 清单（AES-128），key 和分片都是绝对地址，播放器直连，不中转。"
+      "version": "1.0.12",
+      "description": "荔枝短剧（liz01.com）：全站 858 部 AI短剧，都市 / 现言 / 古装 / 玄幻 / 商战 / 古言 / 仙侠 / 战神 / 甜宠 / 奇幻 / 逆袭 / 青春 / 权谋 / 科幻 / 动作 / 家庭 / 穿越 / 男同 共 18 个分类，外加全部短剧、热门、热播周榜三个聚合入口和热门标签入口；全部支持翻页、关键词搜索。\n\n封面：站点封面是 AES-256 加密的图，App 直接拿是乱码，本插件全部预先解密、缩图后托管，列表和详情都能正常出图。\n\n取流：走站点带签名的 HLS 清单（AES-128），key 和分片都是绝对地址，播放器直连，不中转。\n\n【修复版】列表/详情/播放已按现行站点重做：播放走站方公开接口当场下发的签名 HLS。封面解密缩图托管是原作者离线资产，本版没有，封面暂用原站加密图地址占位，App 内可能显示异常。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.manga18fx",
@@ -471,8 +504,11 @@
       "manifest": "packages/com.idj.bundled.noyboiwy.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.19",
-      "description": "汽水短剧：详情 /drama/{uuid}，集数 /drama/{uuid}/{集数}，分类/搜索/首页均可浏览。\nv1.0.8 根治 HTTP 428：站点播放清单要登录态 Cookie，播放器本身不带；插件取到清单后转存公开地址再播，播放器不再需要凭证，分片仍直连官方 CDN。\nv1.0.9 修好封面：站点封面是加密 .bnc，宿主图片加载器拿到是乱码所以一直占位图。现改为读已解密的公开封面（全站 3759 部已全部收录），列表/分类/搜索/详情都有图。"
+      "version": "1.0.20",
+      "description": "汽水短剧：详情 /drama/{uuid}，集数 /drama/{uuid}/{集数}，分类/搜索/首页均可浏览。\nv1.0.8 根治 HTTP 428：站点播放清单要登录态 Cookie，播放器本身不带；插件取到清单后转存公开地址再播，播放器不再需要凭证，分片仍直连官方 CDN。\nv1.0.9 修好封面：站点封面是加密 .bnc，宿主图片加载器拿到是乱码所以一直占位图。现改为读已解密的公开封面（全站 3759 部已全部收录），列表/分类/搜索/详情都有图。\n\n【修复版·部分可用】列表/分类/搜索/详情/分集已按现行站点重做。播放不可用：站方清单需登录态 Cookie（428）并走播放 SDK 签名，原作者靠转存公开清单解决，转存资产不存在，本版无法直出流（play 会明确报错）。封面原图为加密 .bnc，原作者的解密托管资产不存在，封面暂用原站 .bnc 地址占位。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.nuomi",
@@ -480,8 +516,11 @@
       "manifest": "packages/com.idj.bundled.nuomi.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.11",
-      "description": "糯米短剧：热播/新剧/VIP/标签分类，关键词搜索与翻页；详情按集选集，播放走直链 m3u8（国内/国外双线路）。"
+      "version": "1.0.12",
+      "description": "糯米短剧：热播/新剧/VIP/标签分类，关键词搜索与翻页；详情按集选集，播放走直链 m3u8（国内/国外双线路）。\n\n【修复版】按站点公开前端协议重做：接口 AES-128-ECB 加密与签名算法均取自站点公开 JS，游客 token 为前端本地生成的随机值；播放为国内/国外双线路 m3u8 直链。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.one",
@@ -525,12 +564,15 @@
       "manifest": "packages/com.idj.bundled.seht.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.14",
-      "description": "色花堂：国产自拍、麻豆传媒与黑料吃瓜，每日更新。",
+      "version": "1.0.15",
+      "description": "色花堂：国产自拍、麻豆传媒与黑料吃瓜，每日更新。\n\n【修复版】按现行站点重做：列表/分类/搜索/详情齐全，详情页直取带 auth_key 的 HLS 清单（清单与封面域名已按实测补进权限）。",
       "integrity": {
         "files": {
           "seht.js": "sha256-fjaXuxQi7NTXCHM/JonC9oANnDXnNM0YprxKsWCF+hc="
         }
+      },
+      "author": {
+        "name": "小多"
       }
     },
     {
@@ -546,10 +588,13 @@
       "id": "com.idj.bundled.shufu",
       "manifest": "packages/com.idj.bundled.shufu.idjplugin",
       "name": "熟妇天堂",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "description": "熟妇天堂视频（苹果 CMS，28 个分类，列表/详情/搜索/播放；HLS AES-128 加密流由播放器原生解密）",
       "type": "video",
-      "adult": true
+      "adult": true,
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.ssis",
@@ -557,17 +602,23 @@
       "manifest": "packages/com.idj.bundled.ssis.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.10",
-      "description": "SSIS1（ssis1.cc）：JAV 成人视频分享站，全站 7105 部，每日更新，24 条/页。\n\n播放：详情页单集，点即播；播放地址是详情页给的 myavimg.top 真 m3u8（VOD，METHOD=NONE，分片绝对地址，4 部抽查都在 2609.senlin2026.com）。封面 1028.slp261028.top 真 JPEG。\n\n站点特点：全站 HTML 是 XOR 加密的（密钥 InkWave@2026#!），真数据在 window.__INITIAL_DATA__ 里；插件用纯 JS 解密（QuickJS 无 atob/Buffer/TextDecoder）。站前有 Cloudflare，manifest 开 cloudflare=true。\n\nv1.0.0：首版。首页最新、42 个分类（/genres 两页全量）、中文搜索（可翻页）。"
+      "version": "1.0.11",
+      "description": "SSIS1（ssis1.cc）：JAV 成人视频分享站，全站 7105 部，每日更新，24 条/页。\n\n播放：详情页单集，点即播；播放地址是详情页给的 myavimg.top 真 m3u8（VOD，METHOD=NONE，分片绝对地址，4 部抽查都在 2609.senlin2026.com）。封面 1028.slp261028.top 真 JPEG。\n\n站点特点：全站 HTML 是 XOR 加密的（密钥 InkWave@2026#!），真数据在 window.__INITIAL_DATA__ 里；插件用纯 JS 解密（QuickJS 无 atob/Buffer/TextDecoder）。站前有 Cloudflare，manifest 开 cloudflare=true。\n\nv1.0.0：首版。首页最新、42 个分类（/genres 两页全量）、中文搜索（可翻页）。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.tangtoutiao",
       "manifest": "packages/com.idj.bundled.tangtoutiao.idjplugin",
       "name": "汤头条",
-      "version": "1.0.10",
-      "description": "汤头条：成人视频站，主播/女优分类 144 个，关键词搜索与翻页；详情页直取 HLS 播放地址（AES-128，播放器自取密钥）。",
+      "version": "1.0.11",
+      "description": "汤头条：成人视频站，主播/女优分类 144 个，关键词搜索与翻页；详情页直取 HLS 播放地址（AES-128，播放器自取密钥）。\n\n【修复版】按现行站点重做：144 个分类自动解析，详情页 data-cdnline + data-url 拼 HLS 直链（CDN 域名已按实测补进权限）。",
       "type": "video",
-      "adult": true
+      "adult": true,
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.tangxin",
@@ -575,8 +626,11 @@
       "manifest": "packages/com.idj.bundled.tangxin.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.12",
-      "description": "糖心Vlog：成人影片库（1749 部、91 位博主）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；新增「博主」分类（按片数排 91 位博主卡，点进看该博主全部视频）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 Referer；封面 hash 与 m3u8 hash 相同可回落拼出）。"
+      "version": "1.0.13",
+      "description": "糖心Vlog：成人影片库（1749 部、91 位博主）；列表/分类/搜索走站内搜索索引 /search-index.json（最新在前，标签过滤、客户端分页 24 条/页）；新增「博主」分类（按片数排 91 位博主卡，点进看该博主全部视频）；详情 /videos/{16位hex}/，播放取 <video data-src> 的 t.5gcdn.xyz m3u8（AES-128 HLS，带视频页 Referer；封面 hash 与 m3u8 hash 相同可回落拼出）。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.tx634",
@@ -593,12 +647,15 @@
       "manifest": "packages/com.idj.bundled.waimaiyuans.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.10",
+      "version": "1.0.11",
       "description": "外卖媛AV（5h6i7j8.waimaiyuans.sbs）：国产/日本/动漫 AV，MacCMS；站方详情页全站 500，详情/播放都走播放页 player_aaaa JSON 直取 m3u8（HLS AES-128）；3 个分类，搜索。",
       "integrity": {
         "files": {
           "waimaiyuans.js": "sha256-RtFBKRczwaz0oSmzWYn0gi+d9fJMxjWpDI4Tvi2DfDk="
         }
+      },
+      "author": {
+        "name": "小多"
       }
     },
     {
@@ -616,17 +673,23 @@
       "manifest": "packages/com.idj.bundled.wowxxx.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.2.10",
-      "description": "WOWXXX（wowxxx.to）：英文欧美站，KVS 系统。最新视频 / 热门影片 / 最佳视频三个榜单，30 多个中文题材分类，中英文关键词搜索，全部支持翻页。\n\n画质：详情页把 2160P / 720P / 480P 各列一条，点哪档就播哪档；播放页「画质」里还能直接切。不会再出现「点了 2160P 结果播 720P」。片源是站点直给的 mp4（支持分段，边下边播）。\n\nv1.2.0：每档分辨率独立可选；播放时把全部档位交给播放器，选中的排第一；去掉会自动降级到 720 的源头探测。"
+      "version": "1.2.11",
+      "description": "WOWXXX（wowxxx.to）：英文欧美站，KVS 系统。最新视频 / 热门影片 / 最佳视频三个榜单，30 多个中文题材分类，中英文关键词搜索，全部支持翻页。\n\n画质：详情页把 2160P / 720P / 480P 各列一条，点哪档就播哪档；播放页「画质」里还能直接切。不会再出现「点了 2160P 结果播 720P」。片源是站点直给的 mp4（支持分段，边下边播）。\n\nv1.2.0：每档分辨率独立可选；播放时把全部档位交给播放器，选中的排第一；去掉会自动降级到 720 的源头探测。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.xbookcn",
       "manifest": "packages/com.idj.bundled.xbookcn.idjplugin",
       "name": "xbook小说",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "description": "xbook小说（xbookcn.net）只读源：长篇目录、短篇 8 分类、双站搜索、详情、目录与正文；长篇按 label 目录分章，短篇一帖一篇",
       "type": "novel",
-      "adult": true
+      "adult": true,
+      "author": {
+        "name": "iDuanJu"
+      }
     },
     {
       "id": "com.idj.bundled.xiangjiao",
@@ -634,8 +697,11 @@
       "manifest": "packages/com.idj.bundled.xiangjiao.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.13",
-      "description": "香蕉短剧（xjai1.com）：只收完全免费的剧。会员剧、金币剧、只免费第 1 集的混合剧一律不进列表，点开详情也会直接提示；免费按站点 charge_type 判断，全集可播。\n\n全站 8000+ 部，免费的约 1%，列表每页要往后多扫几页凑数，翻页会慢一点。\n\n取流：走站点带签名的 HLS 清单（AES-128），key 和分片都是绝对地址，播放器直连，不中转。封面：站点原图 1~5MB，列表扛不住，全部缩到 360 宽后托管。"
+      "version": "1.0.14",
+      "description": "香蕉短剧（xjai1.com）：只收完全免费的剧。会员剧、金币剧、只免费第 1 集的混合剧一律不进列表，点开详情也会直接提示；免费按站点 charge_type 判断，全集可播。\n\n全站 8000+ 部，免费的约 1%，列表每页要往后多扫几页凑数，翻页会慢一点。\n\n取流：走站点带签名的 HLS 清单（AES-128），key 和分片都是绝对地址，播放器直连，不中转。封面：站点原图 1~5MB，列表扛不住，全部缩到 360 宽后托管。\n\n【修复版】只收完全免费剧（charge_type=free，详情复核，非免费剧直接提示）；播放走站方公开游客会话流程，由站方接口当场下发带签名 HLS。封面缩图托管是原作者离线资产，本版没有，封面用原站大图直链。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.xiaokonglong",
@@ -643,8 +709,11 @@
       "manifest": "packages/com.idj.bundled.xiaokonglong.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.13",
-      "description": "恐龙短剧：真人短剧 387 部全库，24 个题材频道，封面托管不失效，播放走明文 mp4 直链。"
+      "version": "1.0.14",
+      "description": "恐龙短剧：真人短剧 387 部全库，24 个题材频道，封面托管不失效，播放走明文 mp4 直链。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.xiaotang",
@@ -652,8 +721,11 @@
       "manifest": "packages/com.idj.bundled.xiaotang.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.11",
-      "description": "小唐短剧（bikamanhuaapp.com）：最新/排行榜/全部视频/26 个题材分类，关键词搜索；详情选集直取每集 m3u8（AES-128 HLS）。"
+      "version": "1.0.12",
+      "description": "小唐短剧（bikamanhuaapp.com）：最新/排行榜/全部视频/26 个题材分类，关键词搜索；详情选集直取每集 m3u8（AES-128 HLS）。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.bundled.xifan",
@@ -686,10 +758,13 @@
       "id": "com.idj.bundled.xs99",
       "manifest": "packages/com.idj.bundled.xs99.idjplugin",
       "name": "99小说",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "description": "99小说（99xs.sbs）只读源：最新更新、9 个分类、搜索、详情、目录与正文；一篇文章按页拆成多章",
       "type": "novel",
-      "adult": true
+      "adult": true,
+      "author": {
+        "name": "iDuanJu"
+      }
     },
     {
       "id": "com.idj.bundled.xvideos",
@@ -724,8 +799,11 @@
       "manifest": "packages/com.idj.bundled.youzidj.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "2.0.11",
-      "description": "柚子短剧 · 换源播放版 v2.0.1（播放失败修复）。列表/分类/搜索/详情/封面仍走柚子原站，播放自动换到能直接出流的源（黑桃短剧 → AI深夜短剧 → 汽水短剧），播放页会写明当前用的是哪个源、这个源有多少集。\n本版修复：①黑桃播放页要过年龄确认，某些手机上取不到地址（报「换源播放失败」）——现在播放页按多组请求头真试，取不到就绕开播放页，直接用详情页里的 CDN 目录地址拼出清单，照样能播；②主源失败时以前并不会真的换到别的源，现在会去另外两个源找同名剧并试播；③详情页会提示替代源只有几集、哪几集播不了。\n为什么要换源：柚子原站的片源带播放凭证门，清单和分片都要 eden_play 凭证，宿主播放器不带 Cookie，App 内点开就是黑屏或 403；替代源的清单和分片是公开直连的（汽水只卡清单，插件取回后转存公开地址再交给播放器）。"
+      "version": "2.0.12",
+      "description": "柚子短剧 · 换源播放版 v2.0.1（播放失败修复）。列表/分类/搜索/详情/封面仍走柚子原站，播放自动换到能直接出流的源（黑桃短剧 → AI深夜短剧 → 汽水短剧），播放页会写明当前用的是哪个源、这个源有多少集。\n本版修复：①黑桃播放页要过年龄确认，某些手机上取不到地址（报「换源播放失败」）——现在播放页按多组请求头真试，取不到就绕开播放页，直接用详情页里的 CDN 目录地址拼出清单，照样能播；②主源失败时以前并不会真的换到别的源，现在会去另外两个源找同名剧并试播；③详情页会提示替代源只有几集、哪几集播不了。\n为什么要换源：柚子原站的片源带播放凭证门，清单和分片都要 eden_play 凭证，宿主播放器不带 Cookie，App 内点开就是黑屏或 403；替代源的清单和分片是公开直连的（汽水只卡清单，插件取回后转存公开地址再交给播放器）。",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.bundled.yyduanju",
@@ -744,11 +822,14 @@
     {
       "id": "com.idj.bundled.zrfme",
       "name": "ZRF聚合",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "manifest": "packages/com.idj.bundled.zrfme.idjplugin",
       "type": "video",
       "adult": false,
-      "description": "ZRF聚合（wme.pp.ua）：虎牙、哔哩哔哩、抖音、快手、网易CC、SOOP、YY、斗鱼八平台直播聚合，免登录直连"
+      "description": "ZRF聚合（wme.pp.ua）：虎牙、哔哩哔哩、抖音、快手、网易CC、SOOP、YY、斗鱼八平台直播聚合，免登录直连",
+      "author": {
+        "name": "小多"
+      }
     },
     {
       "id": "com.idj.dsd-custom",
@@ -756,8 +837,11 @@
       "manifest": "packages/com.idj.dsd-custom.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
-      "description": "帝果短剧站源，支持主备域名自动切换、分类、搜索、详情与播放解析。基于 ericto888 开源模块适配。"
+      "version": "1.0.1",
+      "description": "帝果短剧站源，支持主备域名自动切换、分类、搜索、详情与播放解析。基于 ericto888 开源模块适配。",
+      "author": {
+        "name": "黑果夜剧（适配 ericto888/guoapp-mod-dsd-custom）"
+      }
     },
     {
       "id": "com.idj.ext.18av",
@@ -1053,8 +1137,11 @@
       "manifest": "packages/com.idj.ext.chaoduan.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.14",
-      "description": "超短剧(chaoduan.net):AI成人短剧站,最新上线 / 热门 / 评分 / 集数最多 / 成人向 / 主流剧情 / 动漫风格 + 都市、校园、逆袭、古风、奇幻、禁忌、人妻、母子 8 个题材,关键词搜索,一次给全站结果。播放全程免登录:插件取到当集片源后直接交给播放器拉 CDN 上的 m3u8,画质原样。1.0.2 修好两处:同一部剧连着看时每集会回到第 1 集、部分剧点开提示打不开;现在一集一条会话、片源地址用前先校验有效性,失效自动重取。三条线路自动切换,片源地址本地缓存 40 分钟。"
+      "version": "1.0.15",
+      "description": "超短剧(chaoduan.net):AI成人短剧站,最新上线 / 热门 / 评分 / 集数最多 / 成人向 / 主流剧情 / 动漫风格 + 都市、校园、逆袭、古风、奇幻、禁忌、人妻、母子 8 个题材,关键词搜索,一次给全站结果。播放全程免登录:插件取到当集片源后直接交给播放器拉 CDN 上的 m3u8,画质原样。1.0.2 修好两处:同一部剧连着看时每集会回到第 1 集、部分剧点开提示打不开;现在一集一条会话、片源地址用前先校验有效性,失效自动重取。三条线路自动切换,片源地址本地缓存 40 分钟。",
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.ext.chaoliu",
@@ -1258,10 +1345,13 @@
       "id": "com.idj.ext.duanjuone",
       "manifest": "packages/com.idj.ext.duanjuone.idjplugin",
       "name": "短剧one",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "description": "\n\n短剧one（duanju.one）：AI 短剧资源站，302 部作品，含小编推荐 / NTR / SM调教 / 凌辱 / 仙侠 / 古装 / 家庭 / 幻想 / 校园 / 职场等标签分类，支持搜索与分页。\n\n播放说明：站内分「免费」和「VIP/积分」两类。免费集走站方 /player/public-media 接口，直接拿到 cdn.duanju.one 的 mp4 直链（带时效签名 + Referer 校验，插件已处理）。\n\nVIP/积分集：站方不给未登录用户下发播放地址，点了会明确提示「需要 VIP 或积分购买」，不会白屏。详情页集数上标了（需VIP）。\n\nv1.0.1：修 play() 集号解析（v1.0.0 只读 a.id，真机上每一集都报 E_PARAM“这一集地址无效”）；7 个标签 slug 按站方实测改对（古装 Historical、女同 lesbian、家庭 Home、暗黑 dark-content、校园 school、职场 Workplace、露出 exposure-exhibitionism）。",
       "type": "video",
-      "adult": true
+      "adult": true,
+      "author": {
+        "name": "i短剧"
+      }
     },
     {
       "id": "com.idj.ext.eporner",
@@ -1746,12 +1836,15 @@
       "manifest": "packages/com.idj.ext.javday.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.10",
+      "version": "1.0.11",
       "description": "\n\nJAVDAY（javday.app）：有碼 / 新作上市 / 無修正流出 / 國產AV / AI短劇 / 情色短劇 / 熱門事件，另有最近更新、人氣系列、國產AV廠商三个人气榜；支持关键词（番號、女優、中文）搜索与翻页。\n\n详情页会列出女優、番號、發佈時間和標籤；单片给正片，多集短剧按 Ep1…EpN 全量列出（实测最长 58 集一部不落）。\n\n片源是站点自建的 HLS 直链，裸 m3u8 无加密、不验登录，插件取到地址后先自检清单，活着的才交给播放器；详情页那条带?line= 的会话参数实测过期会 404，插件会自动换成裸地址重试。",
       "integrity": {
         "files": {
           "javday.js": "sha256-MzeNud5pAYH/Qt9qusXBSqN7G1vc7baNiX8F5821ZNk="
         }
+      },
+      "author": {
+        "name": "i短剧"
       }
     },
     {
@@ -2633,8 +2726,11 @@
       "manifest": "packages/com.idj.ikanbot.idjplugin",
       "type": "video",
       "adult": false,
-      "version": "1.0.7",
-      "description": "爱看机器人（ikanbot）全网聚合搜索式影视源，多线路可切换。搜片、分类浏览、m3u8 直链播放。基于 guoapp 开源模块适配。"
+      "version": "1.0.8",
+      "description": "爱看机器人（ikanbot）全网聚合搜索式影视源，多线路可切换。搜片、分类浏览、m3u8 直链播放。基于 guoapp 开源模块适配。",
+      "author": {
+        "name": "黑果夜剧（适配 guoapp-modules/ikanbot）"
+      }
     },
     {
       "adult": true,
