@@ -13,7 +13,7 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 - 上游源 1：`https://my-name-is-alan.github.io/idj-plugins/subscription.json`（74 个）
 - 上游源 2：`https://idjsrc.web.zaka.live/subscription.json`（348 个）
 - 按插件 id 去重：重合 70 个，同 id 取高版本（红果短剧取源 1 的 2.0.24，其余重合多取源 2 的较新版本）
-- 合并后共 **352** 个插件：结构完整可运行 **303** 个、裸清单坏包 **49** 个（见下）
+- 合并后共 **352** 个插件：结构完整可运行 **335** 个、裸清单坏包 **17** 个（见下）
 - 逐包校验：包内 manifest 的 id / 版本与本订阅条目全部一致，无错位
 
 ## 本地修复版（24 个，替换上游原版）
@@ -56,58 +56,70 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 - `com.eric.idj.stripchat` StripChat 1.0.0
 - `com.eric.idj.xvideos` XVideos 1.0.13
 
+## 裸包从零制作（32 个，参照原 manifest 规格重写本体）
+
+以下插件原包只有 manifest、全网无本体，已按 manifest 的规格（域名/能力/站点结构描述）参照同家族插件从零制作本体，在执行台全链复测。版本均在原版基础上 +0.0.1。
+
+### 全链可用（29 个）
+
+- 爱薇社区 `com.idj.bundled.avjb` 1.0.14
+- AVJOY `com.idj.bundled.avjoy` 1.0.13
+- 海角乱伦 `com.idj.bundled.bulun` 1.0.18
+- 抖阴视频 `com.idj.bundled.douyinship` 1.0.12
+- 凤凰短剧 `com.idj.bundled.fenghuang` 1.0.12
+- HoHo `com.idj.bundled.hohoj` 1.0.15
+- 黄火短剧 `com.idj.bundled.huanghuo` 1.0.14
+- 黄桃短剧 `com.idj.bundled.huangtao` 1.0.11
+- 南瓜影视 `com.idj.bundled.hudie` 1.0.12
+- 荔枝短剧 `com.idj.bundled.lizhi` 1.0.12
+- 糯米短剧 `com.idj.bundled.nuomi` 1.0.12
+- 色花堂 `com.idj.bundled.seht` 1.0.15
+- 熟妇天堂 `com.idj.bundled.shufu` 1.0.12
+- SSIS1 `com.idj.bundled.ssis` 1.0.11
+- 汤头条 `com.idj.bundled.tangtoutiao` 1.0.11
+- 糖心Vlog `com.idj.bundled.tangxin` 1.0.13
+- 外卖媛AV `com.idj.bundled.waimaiyuans` 1.0.11
+- WOWXXX `com.idj.bundled.wowxxx` 1.2.11
+- xbook小说 `com.idj.bundled.xbookcn` 1.0.11
+- 香蕉短剧 `com.idj.bundled.xiangjiao` 1.0.14
+- 恐龙短剧 `com.idj.bundled.xiaokonglong` 1.0.14
+- 小唐短剧 `com.idj.bundled.xiaotang` 1.0.12
+- 99小说 `com.idj.bundled.xs99` 1.0.12
+- ZRF聚合 `com.idj.bundled.zrfme` 1.0.16
+- 帝果 `com.idj.dsd-custom` 1.0.1
+- 超短剧 `com.idj.ext.chaoduan` 1.0.15
+- 短剧one `com.idj.ext.duanjuone` 1.0.12
+- JAVDAY `com.idj.ext.javday` 1.0.11
+- 爱看机器人 `com.idj.ikanbot` 1.0.8
+
+### 部分可用（3 个，本体已做，播放环被站点侧门槛挡住）
+
+- 短剧巴士 `com.idj.bundled.duanju84` 1.0.12：五步全通，流 CDN 只认中国 IP，待中国 IP 复验
+- 汽水短剧 `com.idj.bundled.noyboiwy` 1.0.20：列表/详情全通，播放需登录态 Cookie + SDK 签名
+- 柚子短剧 `com.idj.bundled.youzidj` 2.0.12：列表/详情全通，播放有凭证门（403）
+
+注意事项：avjoy 站点已迁新域名（不在原 manifest 权限内，App 安装时需点批准）；lizhi / huanghuo / noyboiwy 的封面是站方加密图且原作者解密资产已不存在，包里用原图 URL 占位，App 内封面可能显示异常，播放不受影响。另有 2 个待验（足球直播 bundled 版、咖啡体育：本体已备、卡在本台出口连通性，未打包，仍按裸包保留）与 15 个不可做（死站/强验证/需服务端密钥等，逐个证据见本机 repair49/TRIAGE.md），仍在下方裸坏包名单中。
+
 ## 裸清单坏包（只有清单、没有脚本，装上也用不了）
 
 以下包在上游就只有 manifest、没有入口脚本（从未发布），按「全收」原则原样保留，仅在此点名：
 
 - `com.idj.a123` 1.0.0
 - `com.idj.bundled.avdb` 1.0.16
-- `com.idj.bundled.avjb` 1.0.13
-- `com.idj.bundled.avjoy` 1.0.12
-- `com.idj.bundled.bulun` 1.0.17
 - `com.idj.bundled.caoliu` 1.0.11
-- `com.idj.bundled.douyinship` 1.0.11
-- `com.idj.bundled.duanju84` 1.0.11
 - `com.idj.bundled.duodu` 1.0.10
-- `com.idj.bundled.fenghuang` 1.0.11
 - `com.idj.bundled.footballlive` 1.0.14
 - `com.idj.bundled.guoguo` 1.0.11
 - `com.idj.bundled.hanxiaoquan` 1.0.12
 - `com.idj.bundled.hanxiucao` 1.1.10
 - `com.idj.bundled.heiliao51` 1.0.10
-- `com.idj.bundled.hohoj` 1.0.14
 - `com.idj.bundled.hongguo` 1.1.27
-- `com.idj.bundled.huanghuo` 1.0.13
-- `com.idj.bundled.huangtao` 1.0.10
-- `com.idj.bundled.hudie` 1.0.11
 - `com.idj.bundled.kafeizhibo` 1.0.17
 - `com.idj.bundled.kuaigan` 1.0.10
-- `com.idj.bundled.lizhi` 1.0.11
-- `com.idj.bundled.noyboiwy` 1.0.19
-- `com.idj.bundled.nuomi` 1.0.11
-- `com.idj.bundled.seht` 1.0.14
-- `com.idj.bundled.shufu` 1.0.11
-- `com.idj.bundled.ssis` 1.0.10
-- `com.idj.bundled.tangtoutiao` 1.0.10
-- `com.idj.bundled.tangxin` 1.0.12
-- `com.idj.bundled.waimaiyuans` 1.0.10
-- `com.idj.bundled.wowxxx` 1.2.10
-- `com.idj.bundled.xbookcn` 1.0.10
-- `com.idj.bundled.xiangjiao` 1.0.13
-- `com.idj.bundled.xiaokonglong` 1.0.13
-- `com.idj.bundled.xiaotang` 1.0.11
 - `com.idj.bundled.xifan` 1.0.17
 - `com.idj.bundled.xigua` 1.0.10
-- `com.idj.bundled.xs99` 1.0.11
 - `com.idj.bundled.youliao` 1.1.10
-- `com.idj.bundled.youzidj` 2.0.11
 - `com.idj.bundled.yyduanju` 1.0.10
-- `com.idj.bundled.zrfme` 1.0.15
-- `com.idj.dsd-custom` 1.0.0
-- `com.idj.ext.chaoduan` 1.0.14
-- `com.idj.ext.duanjuone` 1.0.11
-- `com.idj.ext.javday` 1.0.10
-- `com.idj.ikanbot` 1.0.7
 - `com.zaka.qqmanju` 1.0.14
 
 ## 注意
