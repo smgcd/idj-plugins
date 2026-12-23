@@ -16,20 +16,6 @@
    }
   },
   {
-   "id": "com.eric.idj.footballlive",
-   "name": "足球直播",
-   "manifest": "packages/com.eric.idj.footballlive.idjplugin",
-   "type": "live",
-   "adult": false,
-   "version": "0.9.18",
-   "description": "足球直播插件：修复 JRS 解密后 123kq.live HLS CDN 拦截；保留原公共 CDN 白名单与球队中文匹配。",
-   "category": "live",
-   "author": {
-    "name": "Eric",
-    "contact": "https://github.com/ericto888/iduanju-sources"
-   }
-  },
-  {
    "id": "com.eric.idj.hgaihub",
    "name": "黄瓜AI短剧",
    "manifest": "packages/com.eric.idj.hgaihub.idjplugin",
@@ -225,15 +211,6 @@
    }
   },
   {
-   "id": "com.idj.bundled.avdb",
-   "name": "AVDB",
-   "manifest": "packages/com.idj.bundled.avdb.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.0.16",
-   "description": "AVDB：JavDB 镜像最新榜 + GetAV 播放（1080P），123AV 搜索与兜底"
-  },
-  {
    "id": "com.idj.bundled.avjb",
    "name": "爱薇社区",
    "manifest": "packages/com.idj.bundled.avjb.idjplugin",
@@ -275,15 +252,6 @@
    }
   },
   {
-   "id": "com.idj.bundled.caoliu",
-   "manifest": "packages/com.idj.bundled.caoliu.idjplugin",
-   "name": "草榴社区",
-   "version": "1.0.11",
-   "description": "草榴社区视频（苹果 CMS，15 个分类+13 个子分类，列表/详情/搜索/播放；ge_js_validator 验证由插件自动过）",
-   "type": "video",
-   "adult": true
-  },
-  {
    "id": "com.idj.bundled.douyinship",
    "name": "抖阴视频",
    "manifest": "packages/com.idj.bundled.douyinship.idjplugin",
@@ -306,15 +274,6 @@
    "author": {
     "name": "小多"
    }
-  },
-  {
-   "id": "com.idj.bundled.duodu",
-   "name": "多读短剧",
-   "manifest": "packages/com.idj.bundled.duodu.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.0.10",
-   "description": "多读短剧（duodutek 接口）：甜宠/逆袭/热血/现代/古代五个分类，列表与分集走接口，播放取直链 m3u8；站内没有搜索。"
   },
   {
    "id": "com.idj.bundled.eporner",
@@ -350,15 +309,6 @@
    "adult": false
   },
   {
-   "id": "com.idj.bundled.guoguo",
-   "name": "果果短剧",
-   "manifest": "packages/com.idj.bundled.guoguo.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.0.11",
-   "description": "果果短剧：短剧/电影/电视剧/动漫四个分类，关键词搜索与翻页；详情按线路选集，播放走直链 m3u8。"
-  },
-  {
    "id": "com.idj.bundled.hanime1",
    "name": "Hanime1",
    "manifest": "packages/com.idj.bundled.hanime1.idjplugin",
@@ -371,33 +321,6 @@
    }
   },
   {
-   "id": "com.idj.bundled.hanxiaoquan",
-   "manifest": "packages/com.idj.bundled.hanxiaoquan.idjplugin",
-   "name": "韩小圈",
-   "version": "1.0.12",
-   "description": "韩小圈：韩剧/韩国电影/韩国综艺/韩国动漫，走 www.jennyhow.com 纯 HTML 抓取，分类、搜索、详情分集、播放。",
-   "type": "video",
-   "adult": false
-  },
-  {
-   "id": "com.idj.bundled.hanxiucao",
-   "name": "含羞草",
-   "manifest": "packages/com.idj.bundled.hanxiucao.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.1.10",
-   "description": "含羞草：国产/主播/日韩/欧美/动漫/AI短剧等分类，关键词搜索，合集选集；播放走试看地址改写全片。（封面已托管，列表不再空白）。"
-  },
-  {
-   "id": "com.idj.bundled.heiliao51",
-   "name": "51黑料",
-   "manifest": "packages/com.idj.bundled.heiliao51.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.0.10",
-   "description": "51黑料网：今日黑料 / 必吃热瓜 / 网红黑料 / 明星黑料等 13 个分类，关键词搜索与翻页；详情页直取 HLS 播放地址，封面走镜像。"
-  },
-  {
    "id": "com.idj.bundled.hohoj",
    "name": "HoHo",
    "manifest": "packages/com.idj.bundled.hohoj.idjplugin",
@@ -408,15 +331,6 @@
    "author": {
     "name": "i短剧"
    }
-  },
-  {
-   "id": "com.idj.bundled.hongguo",
-   "manifest": "packages/com.idj.bundled.hongguo.idjplugin",
-   "name": "红果",
-   "version": "1.1.27",
-   "description": "红果 · 榜单 / 真人剧 / 漫剧 / AI剧 / 搜索 / 多画质播放（含 CENC 解密密钥解析）",
-   "type": "shortdrama",
-   "adult": false
   },
   {
    "id": "com.idj.bundled.hqporner",
@@ -539,15 +453,6 @@
    "author": {
     "name": "i短剧"
    }
-  },
-  {
-   "id": "com.idj.bundled.kuaigan",
-   "name": "快感研究所",
-   "manifest": "packages/com.idj.bundled.kuaigan.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.0.10",
-   "description": "快感研究所：中文成人综合站，28 个分类、搜索、AI短剧，点播直接出 HLS 流。"
   },
   {
    "id": "com.idj.bundled.lizhi",
@@ -837,15 +742,6 @@
    }
   },
   {
-   "id": "com.idj.bundled.xifan",
-   "manifest": "packages/com.idj.bundled.xifan.idjplugin",
-   "name": "喜番短剧",
-   "version": "1.0.17",
-   "description": "喜番短剧：快手 tube 接口，精选/新剧/真人/漫剧/完结与 15 个题材、4 个漫剧分类，关键词搜索；详情按 100 集分块取全集，播放走直链 m3u8。",
-   "type": "video",
-   "adult": false
-  },
-  {
    "id": "com.idj.bundled.xigua",
    "name": "西瓜短剧",
    "manifest": "packages/com.idj.bundled.xigua.idjplugin",
@@ -894,15 +790,6 @@
    }
   },
   {
-   "id": "com.idj.bundled.youliao",
-   "name": "有料视频",
-   "manifest": "packages/com.idj.bundled.youliao.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.1.10",
-   "description": "有料视频：13 个分类 + 最新更新；详情播完整全片（试看地址同目录换 index.m3u8）。本版封面改为本站托管的公开图（原站图片是加密数据，播放器直接加载会空白），全站 2.9 万部封面已镜像。"
-  },
-  {
    "id": "com.idj.bundled.youporn",
    "name": "YouPorn",
    "manifest": "packages/com.idj.bundled.youporn.idjplugin",
@@ -924,20 +811,6 @@
    "description": "柚子短剧 · 换源播放版 v2.0.1（播放失败修复）。列表/分类/搜索/详情/封面仍走柚子原站，播放自动换到能直接出流的源（黑桃短剧 → AI深夜短剧 → 汽水短剧），播放页会写明当前用的是哪个源、这个源有多少集。\n本版修复：①黑桃播放页要过年龄确认，某些手机上取不到地址（报「换源播放失败」）——现在播放页按多组请求头真试，取不到就绕开播放页，直接用详情页里的 CDN 目录地址拼出清单，照样能播；②主源失败时以前并不会真的换到别的源，现在会去另外两个源找同名剧并试播；③详情页会提示替代源只有几集、哪几集播不了。\n为什么要换源：柚子原站的片源带播放凭证门，清单和分片都要 eden_play 凭证，宿主播放器不带 Cookie，App 内点开就是黑屏或 403；替代源的清单和分片是公开直连的（汽水只卡清单，插件取回后转存公开地址再交给播放器）。",
    "author": {
     "name": "小多"
-   }
-  },
-  {
-   "id": "com.idj.bundled.yyduanju",
-   "name": "YY短剧",
-   "manifest": "packages/com.idj.bundled.yyduanju.idjplugin",
-   "type": "video",
-   "adult": true,
-   "version": "1.0.10",
-   "description": "YY短剧（dymj1.tv）：AI 成人短剧，2634 部；全部/热播榜/推荐榜/潜力榜/5 个专题，详情分集标 VIP，播放直链 HLS；封面走明文镜像。",
-   "integrity": {
-    "files": {
-     "yyduanju.js": "sha256-beOx04k8veiyYF1H58gV4rOIdGxDfL0xltN1LoX2pIs="
-    }
    }
   },
   {
@@ -4260,20 +4133,6 @@
    "author": {
     "name": "hanbao",
     "contact": "https://www.uaa3.com"
-   }
-  },
-  {
-   "id": "com.zaka.qqmanju",
-   "name": "火龙漫剧",
-   "manifest": "packages/com.zaka.qqmanju.idjplugin",
-   "type": "shortdrama",
-   "adult": false,
-   "version": "1.0.14",
-   "description": "火龙漫剧（com.tencent.kairos）：短剧频道瀑布流、多关键词聚合剧库、题材分类、全站搜索、整剧分集、腾讯视频 HLS 直出播放",
-   "integrity": {
-    "files": {
-     "qqmanju.js": "sha256-00rHpxTgj19o+T3LFg0qvexB4Iev6RMTZUk9O+4WKyI="
-    }
    }
   },
   {
