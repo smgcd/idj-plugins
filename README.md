@@ -103,3 +103,14 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 - 坐实死亡摘除 2 个：51xz（域名被劫持）、nvku（唯一镜像失效）；包文件仍留仓归档。dage 站点维护中（500），暂留观察。
 - 机械补修：字符串形 integrity 全仓复核发现 10 个对不上（多为本地修复版改码未重算），已全部重算升版。
 - 订阅总数 333 → 331。
+- 重复插件二选一：jinguo 与 jinguoduanju 同为金果短剧服务的双插件，按用户决定留 jinguo（shortdrama 类型正确、源码可读、权限干净），jinguoduanju 摘除（包留仓归档）。订阅 331 → 330。
+
+## 2026-12-30 全盘排查处置批 3（MINOR 家族批修）
+
+- 失败伪装成空结果（统一改显式报错）：MacCMS 资源站模板 7 个、insav/javmit/javzw/jin18/kankux/md/memojav/mose365 的 detail、kafeizhibo、eric.xvideos、guohnsqj、xingkongfuli、hl365、jm18comic、hqporner 等。
+- 静默给错东西（逐个断掉造假路径，桩回放新旧对照）：duanjujui 播错集、duanjutv 伪造集数、subvod 首页冒充分类、missav 猜测流、shenye 拿播放页冒充 mp4、hgtvim 拿 /play/ 页冒充 HLS、guochanheiliao 造集兜底。
+- 分页：xnxx/xvideos/taiav/xianxia/one/duanjutv/4kvm/kugou 的 hasMore 与翻页参数按实证或同构依据修正。
+- 写死分类：asextv/avyanjiuyuan 改动态补分类、vjav 改实时接口拉取（失败回退快照）。
+- PROMO 清理：dsd、ppp、ai2048 的 desc 推广文案清除（连同批 2 的 18av，共 4 个清完）。
+- 权限与 CDN 对齐：huanghuo（分片 CDN rgwwmg.cn + 分类/搜索封面补提取 + .bnc 加密封面描述披露）、ixxx、koreanbj-recording、lizhi（封面域补充；加密封面解密密钥不在任何公开材料内，无法离线修复，描述已如实更正）。
+- iqqr2 主站迁址 iqqcj.com 已跟进。javmenu 分页形态、91porn 分类、fuchou/hmav 封面为待验项，已在排查台账留痕。

@@ -3,7 +3,7 @@
     "schema": 1,
     "id": "com.iduanju.hp.koreanbj-recording",
     "name": "KoreanBJ.club 录播",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author": {
       "name": "twobirdsfly (Hentai-Park)",
       "contact": "https://github.com/twobirdsfly/Hentai-Park"
@@ -20,7 +20,9 @@
       "storage": true,
       "cloudflare": true,
       "http": [
+        "*.io12379storege.xyz",
         "*.koreanbj.club",
+        "io12379storege.xyz",
         "koreanbj.club"
       ],
       "media": [
