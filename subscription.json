@@ -1,6 +1,6 @@
 {
   "name": "i短剧插件订阅源（自用合并）",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "plugins": [
     {
       "id": "com.eric.idj.4kvm",
@@ -3161,10 +3161,10 @@
     {
       "id": "com.idj.ext.yiren",
       "name": "伊人AV",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "type": "video",
       "adult": true,
-      "description": "伊人AV（yiren234.cc）。分类与原 py 蜘蛛 1:1（动态解析 /categories，失败时静态表兜底），播放为详情页 JSON-LD VideoObject 的 contentUrl 直链，master 清单在 play 内预解析到子清单。由内置 py 蜘蛛改写。",
+      "description": "伊人AV（yiren234.cc）。分类与原 py 蜘蛛 1:1（动态解析 /categories，失败时静态表兜底），播放为过站方年龄确认表单后详情页 playback-data JSON 中的直链媒体文件（m3u8/mp4），跳过 parser/iframe 线路，master 清单在 play 内预解析到子清单。由内置 py 蜘蛛改写。",
       "manifest": "packages/com.idj.ext.yiren.idjplugin",
       "author": {
         "name": "py 蜘蛛改写"

@@ -20,7 +20,7 @@
 | 麻豆 | `com.idj.ext.md` | 1.0.4 | video |
 | Tasexy | `com.idj.ext.tasexy` | 1.0.2 | video |
 | Utube | `com.idj.ext.utube` | 1.0.2 | video |
-| 伊人AV | `com.idj.ext.yiren` | 1.0.4 | video |
+| 伊人AV | `com.idj.ext.yiren` | 1.0.5 | video |
 | 糖心Fans | `com.idj.ext.zaketxfans` | 1.0.2 | video |
 | 123AV | `com.iduanju.hp.av123` | 1.0.2 | video |
 | Danbooru | `com.iduanju.hp.danbooru` | 1.0.2 | comic |
@@ -296,7 +296,7 @@
 | 夜社短剧 | `com.idj.ext.yesheai` | 1.0.3 | 源2 Zaka | video | 是 |
 | YesPorn | `com.idj.ext.yesporn` | 1.0.0 | 源2 Zaka | video | 是 |
 | 樱花资源 | `com.idj.ext.yinghuazy` | 1.0.0 | 源2 Zaka | video | 是 |
-| 伊人AV | `com.idj.ext.yiren` | 1.0.4 | 本地修复 | video | 是 |
+| 伊人AV | `com.idj.ext.yiren` | 1.0.5 | 本地修复 | video | 是 |
 | YouTube | `com.idj.ext.youtube` | 1.0.0 | 源2 Zaka | video |  |
 | 玉兔资源 | `com.idj.ext.yutuzy` | 1.0.0 | 源2 Zaka | video | 是 |
 | 糖心Fans | `com.idj.ext.zaketxfans` | 1.0.2 | 本地修复 | video | 是 |
