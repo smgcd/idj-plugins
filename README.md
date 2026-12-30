@@ -26,7 +26,7 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 - `com.idj.bundled.huangguaduanju` 1.0.6
 - `com.idj.ext.dingjiaseku` 1.0.1
 - `com.idj.ext.go2av` 1.0.1
-- `com.idj.ext.henhenlu` 1.0.1
+- `com.idj.ext.henhenlu` 1.0.2
 - `com.idj.ext.jin18` 1.0.1
 - `com.idj.ext.km2` 1.0.1
 - `com.idj.ext.md` 1.0.1
@@ -34,16 +34,16 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 - `com.idj.ext.utube` 1.0.1
 - `com.idj.ext.yiren` 1.0.1
 - `com.idj.ext.zaketxfans` 1.0.1
-- `com.iduanju.hp.av123` 1.0.1
-- `com.iduanju.hp.danbooru` 1.0.1
-- `com.iduanju.hp.ehentai` 1.0.1
-- `com.iduanju.hp.gelbooru` 1.0.1
-- `com.iduanju.hp.hanime` 1.0.1
-- `com.iduanju.hp.popkontv-recording` 1.0.1
-- `com.iduanju.hp.popkontv-shortvideo` 1.0.1
+- `com.iduanju.hp.av123` 1.0.2
+- `com.iduanju.hp.danbooru` 1.0.2
+- `com.iduanju.hp.ehentai` 1.0.2
+- `com.iduanju.hp.gelbooru` 1.0.2
+- `com.iduanju.hp.hanime` 1.0.2
+- `com.iduanju.hp.popkontv-recording` 1.0.2
+- `com.iduanju.hp.popkontv-shortvideo` 1.0.2
 - `com.iduanju.hp.soop` 1.0.2
-- `com.iduanju.hp.swag-shortvideo` 1.0.1
-- `com.iduanju.hp.xlovecam` 1.0.1
+- `com.iduanju.hp.swag-shortvideo` 1.0.2
+- `com.iduanju.hp.xlovecam` 1.0.2
 
 ## 散装本体找回重打包（6 个）
 
@@ -85,3 +85,13 @@ i短剧（iDuanJu）插件订阅源：由两个上游源去重合并而成，插
 
 - 各插件包内 manifest 的 `update.url` 仍指向原作者地址，在 App 内对单个插件点「更新」可能会被原版覆盖；订阅级更新以本仓库为准。
 - 插件版权归原作者，本仓库仅作个人自用备份与合并。
+
+## 2026-12-30 全盘排查处置
+
+对订阅内 338 个插件做了全盘排查（机械校验 + 逐个源码深审），处置如下：
+
+- **integrity 修复 33 个**：包内哈希与文件内容不一致，按现文件重算，全部升版。
+- **权限补 4 个**：dj69、jav380 补子域通配；avjoy 补迁址新域 huangguo04.net；xiaotang 补现行主域 xiaobingduanju.com。
+- **henhenlu**：删除指向第三方仓库的 update.url（不受控外部更新通道）。
+- **红线摘除 5 个**：dsd-custom（VIP 绕行）、huai（自动注册刷奖励）、hgdjv（写死设备 ID + 伪造签名）、hjapp（自动注册 + 写死协议密钥）、hghub（复刻加密授权协议）。包文件留仓归档，不再上架。
+- 处置后订阅内共 **333** 个插件。
