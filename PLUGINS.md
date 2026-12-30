@@ -1,6 +1,6 @@
 # 插件清单（2026-12-23 合并版）
 
-订阅内 **333** 个（2026-12-30 全盘排查处置后：integrity 修复 33、权限补 4、红线摘除 5）；另有 19 个包文件留仓归档未上架（早期摘除 14 + 红线摘除 5）
+订阅内 **331** 个（2026-12-30 全盘排查处置后：integrity 修复 33+10、权限补 4、红线摘除 5、断链重修 6、误判死亡复活 5、坐实死亡摘除 2）；另有 21 个包文件留仓归档未上架（早期摘除 14 + 红线摘除 5 + 死亡摘除 2）
 
 判定标准：包文件为完整 JSON 且含 `files` 入口脚本 = 可用；包文件只有 manifest、没有脚本文件 = 坏的（上游从未发布脚本，装进 App 会报语法错）。逐包校验表在本机 `~/workspace/idj-merged/final-report.tsv`（含每包大小与 sha256）。
 
@@ -12,16 +12,16 @@
 | 黄瓜短剧 | `com.eric.idj.huanggua` | 1.4.14 | shortdrama |
 | 野果短剧 | `com.eric.idj.yeguodj` | 0.4.15 | shortdrama |
 | 黄瓜短剧 | `com.idj.bundled.huangguaduanju` | 1.0.6 | video |
-| 顶级AI色库 | `com.idj.ext.dingjiaseku` | 1.0.1 | video |
-| 🔞🆕Go2AV┃工口エロ | `com.idj.ext.go2av` | 1.0.1 | video |
-| 狠狠撸 | `com.idj.ext.henhenlu` | 1.0.2 | video |
-| 18禁乐园 | `com.idj.ext.jin18` | 1.0.1 | video |
-| 新快猫 | `com.idj.ext.km2` | 1.0.1 | video |
-| 麻豆 | `com.idj.ext.md` | 1.0.1 | video |
-| Tasexy | `com.idj.ext.tasexy` | 1.0.1 | video |
-| Utube | `com.idj.ext.utube` | 1.0.1 | video |
-| 伊人AV | `com.idj.ext.yiren` | 1.0.1 | video |
-| 糖心Fans | `com.idj.ext.zaketxfans` | 1.0.1 | video |
+| 顶级AI色库 | `com.idj.ext.dingjiaseku` | 1.0.2 | video |
+| 🔞🆕Go2AV┃工口エロ | `com.idj.ext.go2av` | 1.0.2 | video |
+| 狠狠撸 | `com.idj.ext.henhenlu` | 1.0.3 | video |
+| 18禁乐园 | `com.idj.ext.jin18` | 1.0.2 | video |
+| 新快猫 | `com.idj.ext.km2` | 1.0.2 | video |
+| 麻豆 | `com.idj.ext.md` | 1.0.2 | video |
+| Tasexy | `com.idj.ext.tasexy` | 1.0.2 | video |
+| Utube | `com.idj.ext.utube` | 1.0.2 | video |
+| 伊人AV | `com.idj.ext.yiren` | 1.0.4 | video |
+| 糖心Fans | `com.idj.ext.zaketxfans` | 1.0.2 | video |
 | 123AV | `com.iduanju.hp.av123` | 1.0.2 | video |
 | Danbooru | `com.iduanju.hp.danbooru` | 1.0.2 | comic |
 | E-Hentai | `com.iduanju.hp.ehentai` | 1.0.2 | comic |
@@ -65,34 +65,34 @@
 | HoHo | `com.idj.bundled.hohoj` | 1.0.16 | 源2 Zaka | video | 是 |
 | HQPorner | `com.idj.bundled.hqporner` | 1.1.3 | 源2 Zaka | video | 是 |
 | 黄瓜短剧 | `com.idj.bundled.huangguaduanju` | 1.0.6 | 本地修复 | video | 是 |
-| 黄火短剧 | `com.idj.bundled.huanghuo` | 1.0.13 | 源2 Zaka | video | 是 |
+| 黄火短剧 | `com.idj.bundled.huanghuo` | 1.0.14 | 源2 Zaka | video | 是 |
 | 黄桃短剧 | `com.idj.bundled.huangtao` | 1.0.12 | 源2 Zaka | video | 是 |
 | 南瓜影视 | `com.idj.bundled.hudie` | 1.0.13 | 源2 Zaka | video | 是 |
 | Jable | `com.idj.bundled.jable` | 1.1.2 | 源2 Zaka | video | 是 |
 | JAVHD | `com.idj.bundled.javhd` | 1.0.5 | 源2 Zaka | video | 是 |
 | 18comic 禁漫 | `com.idj.bundled.jm18comic` | 1.0.1 | 源1 Alan | comic | 是 |
 | Komikindo | `com.idj.bundled.komikindo` | 1.0.1 | 源2 Zaka | comic | 是 |
-| 荔枝短剧 | `com.idj.bundled.lizhi` | 1.0.11 | 源2 Zaka | video | 是 |
+| 荔枝短剧 | `com.idj.bundled.lizhi` | 1.0.12 | 源2 Zaka | video | 是 |
 | Manga18fx | `com.idj.bundled.manga18fx` | 1.1.2 | 源2 Zaka | comic | 是 |
 | MissAV | `com.idj.bundled.missav` | 1.1.2 | 源2 Zaka | video | 是 |
-| 汽水短剧 | `com.idj.bundled.noyboiwy` | 1.0.19 | 源2 Zaka | video | 是 |
-| 糯米短剧 | `com.idj.bundled.nuomi` | 1.0.11 | 源2 Zaka | video | 是 |
+| 汽水短剧 | `com.idj.bundled.noyboiwy` | 1.0.20 | 源2 Zaka | video | 是 |
+| 糯米短剧 | `com.idj.bundled.nuomi` | 1.0.12 | 源2 Zaka | video | 是 |
 | ONE一个 | `com.idj.bundled.one` | 1.0.0 | 源2 Zaka | video | 是 |
 | Pornhub | `com.idj.bundled.pornhub` | 1.1.9 | 源2 Zaka | video | 是 |
 | 亚洲素人 | `com.idj.bundled.ppp` | 1.0.6 | 源2 Zaka | video | 是 |
 | RedTube | `com.idj.bundled.redtube` | 1.1.2 | 源2 Zaka | video | 是 |
-| 色花堂 | `com.idj.bundled.seht` | 1.0.14 | 源2 Zaka | video | 是 |
+| 色花堂 | `com.idj.bundled.seht` | 1.0.16 | 源2 Zaka | video | 是 |
 | 深夜短剧 | `com.idj.bundled.shenye` | 1.0.10 | 源2 Zaka | video | 是 |
 | 熟妇天堂 | `com.idj.bundled.shufu` | 1.0.13 | 源2 Zaka | video | 是 |
 | SSIS1 | `com.idj.bundled.ssis` | 1.0.12 | 源2 Zaka | video | 是 |
-| 汤头条 | `com.idj.bundled.tangtoutiao` | 1.0.10 | 源2 Zaka | video | 是 |
+| 汤头条 | `com.idj.bundled.tangtoutiao` | 1.0.11 | 源2 Zaka | video | 是 |
 | 糖心Vlog | `com.idj.bundled.tangxin` | 1.0.14 | 源2 Zaka | video | 是 |
 | 634影视 | `com.idj.bundled.tx634` | 1.1.2 | 源1 Alan | video | 是 |
 | 外卖媛AV | `com.idj.bundled.waimaiyuans` | 1.0.12 | 源2 Zaka | video | 是 |
 | Whos.tv | `com.idj.bundled.whos` | 1.0.4 | 源2 Zaka | video | 是 |
 | WOWXXX | `com.idj.bundled.wowxxx` | 1.2.12 | 源2 Zaka | video | 是 |
 | xbook小说 | `com.idj.bundled.xbookcn` | 1.0.12 | 源2 Zaka | novel | 是 |
-| 香蕉短剧 | `com.idj.bundled.xiangjiao` | 1.0.13 | 源2 Zaka | video | 是 |
+| 香蕉短剧 | `com.idj.bundled.xiangjiao` | 1.0.15 | 源2 Zaka | video | 是 |
 | 恐龙短剧 | `com.idj.bundled.xiaokonglong` | 1.0.15 | 源2 Zaka | video | 是 |
 | 小唐短剧 | `com.idj.bundled.xiaotang` | 1.0.13 | 源2 Zaka | video | 是 |
 | 西瓜短剧 | `com.idj.bundled.xigua` | 1.0.11 | 源2 Zaka | video | 是 |
@@ -102,9 +102,8 @@
 | YouPorn | `com.idj.bundled.youporn` | 1.1.2 | 源2 Zaka | video | 是 |
 | 柚子短剧 | `com.idj.bundled.youzidj` | 2.0.13 | 源2 Zaka | video | 是 |
 | ZRF聚合 | `com.idj.bundled.zrfme` | 1.0.17 | 源2 Zaka | video |  |
-| 18AV | `com.idj.ext.18av` | 1.0.3 | 源2 Zaka | video | 是 |
+| 18AV | `com.idj.ext.18av` | 1.0.6 | 源2 Zaka | video | 是 |
 | 321AV | `com.idj.ext.321av` | 1.0.1 | 源2 Zaka | video | 是 |
-| 51X | `com.idj.ext.51xz` | 1.0.0 | 源2 Zaka | video | 是 |
 | 591AV┃亚洲素人 | `com.idj.ext.591av` | 1.0.1 | 源2 Zaka | video | 是 |
 | 6789影视 | `com.idj.ext.6789ysw` | 1.0.0 | 源2 Zaka | video |  |
 | 👑帝皇影视┃黄色仓库 | `com.idj.ext.69ck` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -116,7 +115,7 @@
 | 2048AI | `com.idj.ext.ai2048` | 1.0.1 | 源2 Zaka | video | 是 |
 | 4K.AI短剧 | `com.idj.ext.ai4k` | 1.0.0 | 源2 Zaka | video | 是 |
 | 爱豆 | `com.idj.ext.aida3` | 1.0.3 | 源2 Zaka | video | 是 |
-| AI短剧AV | `com.idj.ext.aidj` | 1.0.0 | 源2 Zaka | video | 是 |
+| AI短剧AV | `com.idj.ext.aidj` | 1.0.2 | 源2 Zaka | video | 是 |
 | AI短剧网 | `com.idj.ext.aiduanju` | 1.0.1 | 源2 Zaka | video | 是 |
 | 爱果短剧 | `com.idj.ext.aiguo` | 1.0.3 | 源2 Zaka | video | 是 |
 | AIHI | `com.idj.ext.aihi` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -130,7 +129,7 @@
 | 奥斯卡资源 | `com.idj.ext.aosikazy` | 1.0.0 | 源2 Zaka | video | 是 |
 | A色TV | `com.idj.ext.asextv` | 1.0.0 | 源2 Zaka | video | 是 |
 | AV大平台 | `com.idj.ext.avbigplat` | 1.0.0 | 源2 Zaka | video | 是 |
-| AVHWA | `com.idj.ext.avhwa` | 1.0.0 | 源2 Zaka | video | 是 |
+| AVHWA | `com.idj.ext.avhwa` | 1.0.1 | 源2 Zaka | video | 是 |
 | AV Today | `com.idj.ext.avtoday` | 1.0.0 | 源2 Zaka | video | 是 |
 | AV研究院 | `com.idj.ext.avyanjiuyuan` | 1.0.0 | 源2 Zaka | video | 是 |
 | 厂长资源 | `com.idj.ext.changzhangzy` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -150,7 +149,7 @@
 | 天天A片 | `com.idj.ext.dayday` | 1.0.0 | 源2 Zaka | video | 是 |
 | 多多短剧 | `com.idj.ext.dddj` | 1.0.0 | 源2 Zaka | shortdrama | 是 |
 | 低端影视 | `com.idj.ext.ddys` | 1.0.0 | 源2 Zaka | video |  |
-| 顶级AI色库 | `com.idj.ext.dingjiaseku` | 1.0.1 | 本地修复 | video | 是 |
+| 顶级AI色库 | `com.idj.ext.dingjiaseku` | 1.0.2 | 本地修复 | video | 是 |
 | 69短剧 | `com.idj.ext.dj69` | 1.0.1 | 源2 Zaka | video | 是 |
 | 短剧窝 | `com.idj.ext.djwo` | 1.0.0 | 源2 Zaka | video | 是 |
 | 豆豆资源 | `com.idj.ext.doudouzy` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -166,7 +165,7 @@
 | AI小视频·ficeforand | `com.idj.ext.ficeforand` | 1.0.0 | 源2 Zaka | video | 是 |
 | 妇愁者联盟 | `com.idj.ext.fuchou` | 1.0.0 | 源2 Zaka | video | 是 |
 | GetAV┃綜合 | `com.idj.ext.getav` | 1.0.0 | 源2 Zaka | video | 是 |
-| 🔞🆕Go2AV┃工口エロ | `com.idj.ext.go2av` | 1.0.1 | 本地修复 | video | 是 |
+| 🔞🆕Go2AV┃工口エロ | `com.idj.ext.go2av` | 1.0.2 | 本地修复 | video | 是 |
 | 高清仓库 | `com.idj.ext.gqck` | 1.0.0 | 源2 Zaka | video | 是 |
 | 欲望乐园 | `com.idj.ext.guohnsqj` | 1.0.0 | 源2 Zaka | video | 是 |
 | 古装AI | `com.idj.ext.guzhuang` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -177,7 +176,7 @@
 | 嘿嘿资源 | `com.idj.ext.heiheizy` | 1.0.0 | 源2 Zaka | video | 是 |
 | 黑料资源 | `com.idj.ext.heiliaozy` | 1.0.0 | 源2 Zaka | video | 是 |
 | 黑桃短剧 | `com.idj.ext.heitaoduanju` | 1.0.0 | 源2 Zaka | shortdrama | 是 |
-| 狠狠撸 | `com.idj.ext.henhenlu` | 1.0.2 | 本地修复 | video | 是 |
+| 狠狠撸 | `com.idj.ext.henhenlu` | 1.0.3 | 本地修复 | video | 是 |
 | HereXXX | `com.idj.ext.herexxx` | 1.0.0 | 源2 Zaka | video | 是 |
 | 黄瓜AI短剧 | `com.idj.ext.hgai` | 1.0.0 | 源2 Zaka | shortdrama | 是 |
 | 黄果AI短剧 | `com.idj.ext.hgaidj` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -195,7 +194,7 @@
 | 黄瓜资源 | `com.idj.ext.huangguazy` | 1.0.0 | 源2 Zaka | video | 是 |
 | 黄果漫剧 | `com.idj.ext.huangguomanju` | 1.0.0 | 源2 Zaka | video | 是 |
 | 剧果 | `com.idj.ext.huangju` | 1.0.5 | 源2 Zaka | video | 是 |
-| 黄色仓库 | `com.idj.ext.huangsecangku` | 1.0.0 | 源2 Zaka | video | 是 |
+| 黄色仓库 | `com.idj.ext.huangsecangku` | 1.0.1 | 源2 Zaka | video | 是 |
 | 幻影AI | `com.idj.ext.huanyingai` | 1.0.0 | 源2 Zaka | video | 是 |
 | 火速资源 | `com.idj.ext.huosuzy` | 1.0.0 | 源2 Zaka | video | 是 |
 | iKun资源 | `com.idj.ext.ikunzy` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -219,7 +218,7 @@
 | JavTiful | `com.idj.ext.javtiful` | 1.7.3 | 源2 Zaka | video | 是 |
 | 🔞🆕JAVWine┃歐美無碼 | `com.idj.ext.javwine` | 1.0.0 | 源2 Zaka | video | 是 |
 | Jav中文 | `com.idj.ext.javzw` | 1.0.0 | 源2 Zaka | video | 是 |
-| 18禁乐园 | `com.idj.ext.jin18` | 1.0.1 | 本地修复 | video | 是 |
+| 18禁乐园 | `com.idj.ext.jin18` | 1.0.2 | 本地修复 | video | 是 |
 | 金果短剧 | `com.idj.ext.jinguo` | 1.0.0 | 源2 Zaka | shortdrama | 是 |
 | 禁果短剧 | `com.idj.ext.jinguoduanju` | 1.3.3 | 源2 Zaka | video | 是 |
 | 极品资源 | `com.idj.ext.jipinzy` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -232,13 +231,13 @@
 | KanAV | `com.idj.ext.kanav` | 1.0.5 | 源2 Zaka | video | 是 |
 | 看裤X | `com.idj.ext.kankux` | 1.0.0 | 源2 Zaka | video | 是 |
 | KissJAV | `com.idj.ext.kissjav` | 1.0.3 | 源2 Zaka | video | 是 |
-| 新快猫 | `com.idj.ext.km2` | 1.0.1 | 本地修复 | video | 是 |
+| 新快猫 | `com.idj.ext.km2` | 1.0.2 | 本地修复 | video | 是 |
 | 快活影院 | `com.idj.ext.kuaihuo` | 1.0.0 | 源2 Zaka | video | 是 |
 | 老色P资源 | `com.idj.ext.laosepzy` | 1.0.0 | 源2 Zaka | video | 是 |
 | 乐播资源 | `com.idj.ext.lebozy` | 1.0.0 | 源2 Zaka | video | 是 |
 | AI深夜短剧 | `com.idj.ext.licefor` | 1.0.5 | 源2 Zaka | video | 是 |
 | 麻豆社 | `com.idj.ext.madou` | 1.0.10 | 源2 Zaka | video | 是 |
-| 麻豆 | `com.idj.ext.md` | 1.0.1 | 本地修复 | video | 是 |
+| 麻豆 | `com.idj.ext.md` | 1.0.2 | 本地修复 | video | 是 |
 | MemoJav | `com.idj.ext.memojav` | 1.0.0 | 源2 Zaka | video | 是 |
 | MissAV | `com.idj.ext.missav` | 1.0.3 | 源2 Zaka | video | 是 |
 | 魔都资源 | `com.idj.ext.moduzy` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -247,7 +246,6 @@
 | 母子视频 | `com.idj.ext.muzi` | 1.0.0 | 源2 Zaka | video | 是 |
 | MythAV | `com.idj.ext.mythav` | 1.0.0 | 源2 Zaka | video | 是 |
 | 奶香香资源 | `com.idj.ext.naixxzy` | 1.0.0 | 源2 Zaka | video | 是 |
-| 女优库在线 | `com.idj.ext.nvku` | 1.0.0 | 源2 Zaka | video | 是 |
 | OKXXX | `com.idj.ext.okxxx` | 1.0.0 | 源2 Zaka | video | 是 |
 | 🔞一点播 | `com.idj.ext.one` | 1.0.0 | 源2 Zaka | video | 是 |
 | PacHub | `com.idj.ext.pachub` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -275,12 +273,12 @@
 | 九色 | `com.idj.ext.tanhua91` | 1.0.0 | 源2 Zaka | video | 是 |
 | 探花AV | `com.idj.ext.tanhuavip14` | 1.0.0 | 源2 Zaka | video | 是 |
 | 桃花资源 | `com.idj.ext.taohuazy` | 1.0.0 | 源2 Zaka | video | 是 |
-| Tasexy | `com.idj.ext.tasexy` | 1.0.1 | 本地修复 | video | 是 |
+| Tasexy | `com.idj.ext.tasexy` | 1.0.2 | 本地修复 | video | 是 |
 | 🔞探花短视频┃thdh | `com.idj.ext.thdh` | 1.0.0 | 源2 Zaka | video | 是 |
 | thePorny | `com.idj.ext.theporny` | 1.0.0 | 源2 Zaka | video | 是 |
 | TokyoMotion | `com.idj.ext.tokyomotion` | 1.0.0 | 源2 Zaka | video | 是 |
 | TopJAV | `com.idj.ext.topjav` | 1.0.0 | 源2 Zaka | video | 是 |
-| Utube | `com.idj.ext.utube` | 1.0.1 | 本地修复 | video | 是 |
+| Utube | `com.idj.ext.utube` | 1.0.2 | 本地修复 | video | 是 |
 | VJAV | `com.idj.ext.vjav` | 1.0.0 | 源2 Zaka | video | 是 |
 | 无水印资源 | `com.idj.ext.wsyzy` | 1.0.0 | 源2 Zaka | video | 是 |
 | xHamster | `com.idj.ext.xhamster` | 1.0.0 | 源2 Zaka | video | 是 |
@@ -299,12 +297,12 @@
 | 夜社短剧 | `com.idj.ext.yesheai` | 1.0.3 | 源2 Zaka | video | 是 |
 | YesPorn | `com.idj.ext.yesporn` | 1.0.0 | 源2 Zaka | video | 是 |
 | 樱花资源 | `com.idj.ext.yinghuazy` | 1.0.0 | 源2 Zaka | video | 是 |
-| 伊人AV | `com.idj.ext.yiren` | 1.0.1 | 本地修复 | video | 是 |
+| 伊人AV | `com.idj.ext.yiren` | 1.0.4 | 本地修复 | video | 是 |
 | YouTube | `com.idj.ext.youtube` | 1.0.0 | 源2 Zaka | video |  |
 | 玉兔资源 | `com.idj.ext.yutuzy` | 1.0.0 | 源2 Zaka | video | 是 |
-| 糖心Fans | `com.idj.ext.zaketxfans` | 1.0.1 | 本地修复 | video | 是 |
+| 糖心Fans | `com.idj.ext.zaketxfans` | 1.0.2 | 本地修复 | video | 是 |
 | 360资源 | `com.idj.ext.zy360` | 1.0.0 | 源2 Zaka | video | 是 |
-| 国产黑料 | `com.idj.guochanheiliao` | 1.0.6 | 源2 Zaka | video | 是 |
+| 国产黑料 | `com.idj.guochanheiliao` | 1.0.7 | 源2 Zaka | video | 是 |
 | 爱看机器人 | `com.idj.ikanbot` | 1.0.9 | 源2 Zaka | video |  |
 | 绿果短剧 | `com.idj.lvguo` | 1.0.0 | 源2 Zaka | video | 是 |
 | 漫小肆韓漫 | `com.idj.msxhm` | 1.0.3 | 源2 Zaka | comic | 是 |
@@ -377,13 +375,13 @@
 | AVDB | `com.idj.bundled.avdb` | 1.0.16 | 源2 Zaka | video |
 | 草榴社区 | `com.idj.bundled.caoliu` | 1.0.11 | 源2 Zaka | video |
 | 多读短剧 | `com.idj.bundled.duodu` | 1.0.10 | 源2 Zaka | video |
-| 足球直播 | `com.idj.bundled.footballlive` | 1.0.14 | 源2 Zaka | video |
+| 足球直播 | `com.idj.bundled.footballlive` | 1.0.15 | 源2 Zaka | video |
 | 果果短剧 | `com.idj.bundled.guoguo` | 1.0.11 | 源2 Zaka | video |
 | 韩小圈 | `com.idj.bundled.hanxiaoquan` | 1.0.12 | 源2 Zaka | video |
 | 含羞草 | `com.idj.bundled.hanxiucao` | 1.1.10 | 源2 Zaka | video |
 | 51黑料 | `com.idj.bundled.heiliao51` | 1.0.10 | 源2 Zaka | video |
 | 红果 | `com.idj.bundled.hongguo` | 1.1.27 | 源2 Zaka | shortdrama |
-| 咖啡体育 | `com.idj.bundled.kafeizhibo` | 1.0.17 | 源2 Zaka | video |
+| 咖啡体育 | `com.idj.bundled.kafeizhibo` | 1.0.18 | 源2 Zaka | video |
 | 快感研究所 | `com.idj.bundled.kuaigan` | 1.0.10 | 源2 Zaka | video |
 | 喜番短剧 | `com.idj.bundled.xifan` | 1.0.17 | 源2 Zaka | video |
 | 有料视频 | `com.idj.bundled.youliao` | 1.1.10 | 源2 Zaka | video |
