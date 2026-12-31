@@ -307,7 +307,7 @@
 | 漫小肆韓漫 | `com.idj.msxhm` | 1.0.3 | 源2 Zaka | comic | 是 |
 | 包子漫画 | `com.iduanju.comic.baozimh` | 1.0.1 | 源1 Alan | comic |  |
 | MangaDex | `com.iduanju.comic.mangadex` | 1.0.1 | 源1 Alan | comic |  |
-| 红果短剧 | `com.iduanju.hongguo` | 2.0.24 | 源1 Alan | shortdrama |  |
+| 红果短剧 | `com.iduanju.hongguo` | 2.0.25 | 源1 Alan | shortdrama |  |
 | 123AV | `com.iduanju.hp.av123` | 1.0.2 | 本地修复 | video | 是 |
 | CAM4 | `com.iduanju.hp.cam4` | 1.0.1 | 源2 Zaka | video | 是 |
 | CamwhoresBay 亚洲录播 | `com.iduanju.hp.camwhoresbay-recording` | 1.0.0 | 源1 Alan | video | 是 |
